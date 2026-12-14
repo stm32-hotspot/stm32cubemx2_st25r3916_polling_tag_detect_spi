@@ -609,8 +609,8 @@
         "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.librfal6.1.0.0",
-        "folder": "misc/STMicroelectronics.librfal6.1.0.0"
+        "packName": "STMicroelectronics.librfal6.1.0.1",
+        "folder": "misc/STMicroelectronics.librfal6.1.0.1"
       },
       {
         "packName": "STMicroelectronics.mcp2562fd_hw-part.2.1.0",
@@ -669,12 +669,14 @@
       "EWARM": {
         "outputPath": "c562re_nfc06a1_st25r3916_polling_tag_detect_spi_ewarm",
         "toolchain": "IAR",
+        "buildProfile": "Debug",
         "exportSource": "include-packs-from-local",
         "removeBoard": true
       }
     },
     "lastUsedFormat": "EWARM"
-  }
+  },
+  "version": 2
 }"""
 "File: .settings/exti.store.json" = """
 {
@@ -2313,7 +2315,7 @@ solution:
     - pack: STMicroelectronics::crystal_hw-part@2.2.0
     - pack: STMicroelectronics::esd_hw-part@2.2.0
     - pack: STMicroelectronics::led_hw-part@2.5.0
-    - pack: STMicroelectronics::librfal6@1.0.0
+    - pack: STMicroelectronics::librfal6@1.0.1
     - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
     - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
     - pack: STMicroelectronics::st-link_hw-part@2.1.0
@@ -2819,7 +2821,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "57856cb0-89ea-4907-a22e-f83d7af15aea",
-        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0#Lib_RFAL6_Code_Condition",
+        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1#librfal6 CFG Condition",
         "label": "STM32CubeMX2 Config:librfal6",
         "expanded": true,
         "userAdded": true
@@ -2827,7 +2829,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "b3747b89-9277-49e4-a1a4-fdac08deb4f6",
-        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:rfal6:Core@1.0.0",
+        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:rfal6:Core@1.0.1",
         "label": "rfal6:Core",
         "expanded": true,
         "userAdded": false
@@ -4089,7 +4091,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0#Lib_RFAL6_Code_Condition": [
+      "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1#librfal6 CFG Condition": [
         {
           "index": 13,
           "instanceId": "de701b72-5db4-4082-8b8f-ab77d1ca9000",
@@ -4097,8 +4099,7 @@ solution:
           "settings": {
             "parameters": {
               "info": {
-                "label": "MX_ST25R3916_1",
-                "NFC6Chips": "ST25R3916"
+                "label": "MX_ST25R3916_1"
               }
             }
           }
@@ -4566,8 +4567,8 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:SPI@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
-    - component: STMicroelectronics::Network:rfal6:Core@1.0.0
-    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0
+    - component: STMicroelectronics::Network:rfal6:Core@1.0.1
+    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1
     - component: STMicroelectronics::Utility:Basic stdio:Core@1.0.0
     - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
@@ -4592,4 +4593,4 @@ project:
 ["Project Description"]
 workingAreaId = "47031bf4-89e8-43e6-908c-24a41f4a9fc0"
 version = "1"
-mx2Version = "1.1.0"
+mx2Version = "1.2.0"
